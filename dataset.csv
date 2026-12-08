@@ -1,0 +1,16 @@
+text,sentiment
+I am very happy,positive
+I love this product,positive
+This is amazing,positive
+I feel wonderful,positive
+Today is a great day,positive
+I hate this product,negative
+This is very bad,negative
+I am feeling sad,negative
+Worst experience ever,negative
+I am disappointed,negative
+The product is okay,neutral
+It is an average day,neutral
+Nothing special,neutral
+The service is normal,neutral
+It is neither good nor bad,neutral
