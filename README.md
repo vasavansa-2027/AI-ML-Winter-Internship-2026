@@ -63,3 +63,52 @@ This project uses Microsoft Excel to manage and analyse student marks.
 
 ## Project Outcome
 Created a student marks database and performed basic calculations using Excel formulas.
+
+# Real-Time Object Detection using OpenCV and YOLO
+
+## 1. Project Description
+This project detects objects in real time using a webcam. It uses the YOLO model to identify objects and OpenCV to capture and display video.
+
+## 2. Technologies Used
+- Python
+- OpenCV
+- Ultralytics YOLO
+
+## 3. Features
+- Detects objects using a webcam.
+- Displays object names.
+- Draws bounding boxes around detected objects.
+- Works in real time.
+
+## 4. Installation
+Install the required libraries using:
+
+```bash
+pip install opencv-python
+pip install ultralytics
+```
+
+## 5. How to Run
+1. Download or clone this repository.
+2. Open the project in VS Code.
+3. Install the required libraries.
+4. Run the following command:
+
+```bash
+python object_detection.py
+```
+
+5. The webcam will open and start detecting objects.
+6. Press **Q** to close the application.
+
+## 6. How It Works
+- OpenCV captures video from the webcam.
+- YOLO processes each video frame.
+- The model identifies objects.
+- Bounding boxes and object names are displayed on the screen.
+
+## 7. Project Files
+- `object_detection.py` – Main Python program.
+
+## 8. Note
+This project uses a pretrained YOLO model. Detection accuracy depends on the model and the objects being detected.
