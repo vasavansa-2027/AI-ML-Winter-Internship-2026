@@ -112,3 +112,34 @@ python object_detection.py
 
 ## 8. Note
 This project uses a pretrained YOLO model. Detection accuracy depends on the model and the objects being detected.
+
+# Checking Model Results
+
+## Objective
+To evaluate a trained machine learning model by testing new examples and recording its predictions.
+
+## Tools Used
+- Python
+- YOLO
+- OpenCV
+- VS Code
+- Webcam
+
+## Working Process
+1. Load the pre-trained YOLO model.
+2. Connect the webcam.
+3. Capture real-time images.
+4. Detect objects using YOLO.
+5. Record predicted labels and confidence scores.
+6. Compare predictions with actual objects.
+
+## Test Results
+Five objects were tested, and all five were correctly identified.
+
+- Total tests: 5
+- Correct predictions: 5
+- Incorrect predictions: 0
+- Sample accuracy: 100%
+
+## Conclusion
+The model successfully detected all five tested objects. This practical helped me understand predictions, confidence scores, model evaluation, and prediction errors.
