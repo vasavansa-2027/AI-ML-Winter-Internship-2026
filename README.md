@@ -143,3 +143,78 @@ Five objects were tested, and all five were correctly identified.
 
 ## Conclusion
 The model successfully detected all five tested objects. This practical helped me understand predictions, confidence scores, model evaluation, and prediction errors.
+
+# Student Task – Domain-Based Project Analysis
+
+## 1. Project Title
+**Real-Time Object Detection Using YOLO**
+
+## 2. Real-World Problem
+
+Identifying and detecting objects manually in images and videos takes time. In applications such as traffic monitoring, security surveillance, and smart systems, automatic object detection is needed.
+
+## 3. Objective
+
+The main objective of this project is to develop an AI-based system that can automatically identify and locate different objects in real-time using a webcam or camera.
+
+## 4. Project Architecture
+
+**Architecture Flow:**
+
+Input (Webcam / Camera)
+↓
+Image Capturing
+↓
+Image Processing (OpenCV)
+↓
+YOLO Pre-trained Model
+↓
+Object Detection and Classification
+↓
+Bounding Boxes and Confidence Scores
+↓
+Final Output (Detected Objects)
+
+## 5. Programming Languages Used
+
+- Python
+
+## 6. Tools and Technologies Required
+
+- Python – Main programming language.
+- YOLO – Object detection model.
+- OpenCV – Image and video processing.
+- Ultralytics – YOLO implementation.
+- VS Code – Development environment.
+- Webcam – Capturing real-time images.
+
+## 7. Working Process
+
+1. First, connect a webcam to the computer.
+2. Capture live video using OpenCV.
+3. Pass each video frame to the YOLO model.
+4. YOLO analyzes the image and identifies objects.
+5. The model predicts the object names and confidence scores.
+6. Bounding boxes are displayed around detected objects.
+7. The results are shown on the computer screen in real-time.
+
+## 8. Expected Output
+
+The system should:
+- Detect objects in real-time.
+- Identify objects such as persons, bottles, mobile phones, and chairs.
+- Display object names.
+- Show confidence scores.
+- Draw bounding boxes around detected objects.
+
+## 9. Real-World Applications
+
+- Traffic monitoring.
+- Security surveillance.
+- Self-driving vehicles.
+- Smart parking systems.
+- Industrial automation.
+
+## 10. Conclusion
+
+This project demonstrates how Artificial Intelligence and Machine Learning can be used to detect objects automatically. It helps us understand computer vision, image processing, object detection, and real-time prediction using YOLO.
